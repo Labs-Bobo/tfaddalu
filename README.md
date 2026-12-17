@@ -23,7 +23,7 @@ Current lesson and word counts are on the [facts page](https://tfaddalu.com/abou
 - [App Store](https://apps.apple.com/us/app/tfaddalu-palestinian-arabic/id6784313314) (iPhone and iPad)
 - [Google Play](https://play.google.com/store/apps/details?id=com.tfaddalu.app)
 
-The first lesson is free. The rest needs Tfaddalu Pro, a monthly or yearly subscription with a 7-day free trial. Prices vary by country and are listed on the [facts page](https://tfaddalu.com/about).
+The first lesson is free. The rest needs Tfaddalu Pro, a monthly or yearly subscription with a 7-day free trial. Prices vary by country. The US ones are on the [facts page](https://tfaddalu.com/about).
 
 ## Free on the website
 
